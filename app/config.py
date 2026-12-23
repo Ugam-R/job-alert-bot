@@ -19,7 +19,11 @@ ADZUNA_APP_KEY = os.environ.get("ADZUNA_APP_KEY", "")
 
 # a job is sent only if its title has a role word AND title/tags have a skill word
 ROLE_WORDS = ["intern", "internship", "fresher", "trainee", "junior", "graduate"]
-KEYWORDS = ["python", "backend", "fastapi", "django", "flask"]
+KEYWORDS = [
+    "python", "backend", "back end", "fastapi", "django", "flask",
+    "software", "developer", "engineer", "web", "full stack", "fullstack",
+    "frontend", "front end", "react", "node", "javascript", "java", "sql", "api",
+]
 
 # drop listings that say they're tied to another country
 BLOCKED_LOCATIONS = [

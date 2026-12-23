@@ -9,6 +9,7 @@ def _job(title, tags="", location=""):
 
 def test_matches_requires_intern_role():
     assert digest.matches(_job("Python Intern"))
+    assert digest.matches(_job("Software Engineer Intern"))
     assert not digest.matches(_job("Senior Python Developer"))
 
 
